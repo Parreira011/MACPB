@@ -1,0 +1,8 @@
+{
+  "name": "macpb-estoque",
+  "version": "1.0.0",
+  "description": "Sistema de estoque MACPB",
+  "scripts": {
+    "start": "cd backend && npm start"
+  }
+}
